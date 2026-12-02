@@ -1,4 +1,4 @@
-Game version: 3.2
+Game version: 3.4
 
 # Agents
 ```
@@ -60,8 +60,13 @@ Game version: 3.2
 1571 Norma
 1581 Remielle
 1591 Sigrid
+1601 Sunbringer
 1611 Claret
 1621 Roxy
+1631 Severian
+1641 Phoenix
+1651 Kafka
+1661 Robin
 ```
 
 # Weapons
@@ -103,6 +108,7 @@ Game version: 3.2
 13019 Cauldron of Clarity
 13020 The Simmering Pot
 13021 Bloodmarrow Coffer
+13022 Candlelit Scheme
 13101 Demara Battery Mark II
 13103 The Vault
 13106 Housekeeper
@@ -164,8 +170,13 @@ Game version: 3.2
 14157 Chief Sidekick
 14158 Ode of Resurrected Wings
 14159 Knight's Extolment
+14160 Dragonfire Mirage
 14161 Crimson Thirst
 14162 Crimson Moon Casket
+14163 Incarcerating Grip
+14164 Plume of Rebirth
+14165 Requiem Araneae
+14166 Iridescent Starsong
 ```
 
 # Drive Disc Sets
@@ -200,4 +211,6 @@ Game version: 3.2
 34000 The Sky Ablaze
 34100 Feathered Fate
 34200 Thorned Rose
+34300 Monument of the Star
+34400 Bloodwing Nocturne
 ```

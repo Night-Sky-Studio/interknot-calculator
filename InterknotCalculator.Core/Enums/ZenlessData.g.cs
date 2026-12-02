@@ -1,5 +1,5 @@
 /// AUTO-GENERATED, DO NOT EDIT!!!
-/// Game version: 3.2
+/// Game version: 3.4
 
 namespace InterknotCalculator.Core.Enums;
 
@@ -62,8 +62,13 @@ public static class AgentId {
     public const uint Norma = 1571;
     public const uint Remielle = 1581;
     public const uint Sigrid = 1591;
+    public const uint Sunbringer = 1601;
     public const uint Claret = 1611;
     public const uint Roxy = 1621;
+    public const uint Severian = 1631;
+    public const uint Phoenix = 1641;
+    public const uint Kafka = 1651;
+    public const uint Robin = 1661;
 }
 
 public static class WeaponId {
@@ -104,6 +109,7 @@ public static class WeaponId {
     public const uint CauldronOfClarity = 13019;
     public const uint TheSimmeringPot = 13020;
     public const uint BloodmarrowCoffer = 13021;
+    public const uint CandlelitScheme = 13022;
     public const uint DemaraBatteryMarkII = 13101;
     public const uint TheVault = 13103;
     public const uint Housekeeper = 13106;
@@ -165,8 +171,13 @@ public static class WeaponId {
     public const uint ChiefSidekick = 14157;
     public const uint OdeOfResurrectedWings = 14158;
     public const uint KnightsExtolment = 14159;
+    public const uint DragonfireMirage = 14160;
     public const uint CrimsonThirst = 14161;
     public const uint CrimsonMoonCasket = 14162;
+    public const uint IncarceratingGrip = 14163;
+    public const uint PlumeOfRebirth = 14164;
+    public const uint RequiemAraneae = 14165;
+    public const uint IridescentStarsong = 14166;
 }
 
 public static class DriveDiscSetId {
@@ -200,4 +211,6 @@ public static class DriveDiscSetId {
     public const uint TheSkyAblaze = 34000;
     public const uint FeatheredFate = 34100;
     public const uint ThornedRose = 34200;
+    public const uint MonumentOfTheStar = 34300;
+    public const uint BloodwingNocturne = 34400;
 }
