@@ -13,19 +13,6 @@ public class BloodwingNocturne : DriveDiscSet {
             new(Affix.DazeBonus, 0.05)
         ];
     }
-    
-    private bool IsActive { get; set; }
-
-    void Activate(Context c) {
-        if (IsActive) return;
-        IsActive = true;
-        
-        // ...increases all squad members' Sharp DMG dealt by 8% for 25s
-        foreach (var a in c.Team.Values) {
-            a.GetStat(Affix.SharpDmgBonus)
-                .Add(ModifierKey.DiscSet(Id, true), 0.08, ModifierType.CombatFlat);
-        }
-    }
 
     public override void RegisterHooks(Context ctx, uint equipper = 0) {
         base.RegisterHooks(ctx, equipper);
@@ -40,7 +27,13 @@ public class BloodwingNocturne : DriveDiscSet {
                 e.Ability.Tag is not (SkillTag.ExSpecial or SkillTag.Chain) ||
                 agent.CritRate < 0.5) return;
             
-            Activate(c);
+            if (!c.TryActivateGlobal(ModifierKey.DiscSet(Id, true))) return;
+        
+            // ...increases all squad members' Sharp DMG dealt by 8% for 25s
+            foreach (var a in c.Team.Values) {
+                a.GetStat(Affix.SharpDmgBonus)
+                    .Add(ModifierKey.DiscSet(Id, true), 0.08, ModifierType.CombatFlat);
+            }
         };
     }
 }
