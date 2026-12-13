@@ -286,7 +286,8 @@ public abstract class Agent(uint id) {
             GetSkill(ability).Scales.Count > 1 ? $"{ability.Name} {ability.Scale + 1}" : ability.Name,
             ability.Tag,
             total,
-            GetDaze(ctx, ability)
+            GetDaze(ctx, ability),
+            ctx.CollectActionsInfo ? new ActionInfo() : null
         );
         
         ctx.Events.ActionExecuted(ctx, new(this, ability, action));
@@ -389,7 +390,8 @@ public abstract class Agent(uint id) {
             data.ToString(),
             SkillTag.AttributeAnomaly,
             total,
-            element is Element.None ? GetDisorderDaze(ctx.Enemy) : 0
+            element is Element.None ? GetDisorderDaze(ctx.Enemy) : 0,
+            ctx.CollectActionsInfo ? new ActionInfo() : null
         );
     }
 

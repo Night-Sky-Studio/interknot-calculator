@@ -8,6 +8,8 @@ using InterknotCalculator.Core.Classes.Server;
 namespace InterknotCalculator.Core.Classes;
 
 public sealed class Context {
+    public bool CollectActionsInfo { get; set; } = false;
+    
     public Dictionary<uint, Agent> Team { get; } = new();
     public uint MainAgentId { get; set; }
     public Agent MainAgent => Team[MainAgentId];

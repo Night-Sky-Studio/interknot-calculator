@@ -1,5 +1,6 @@
 using InterknotCalculator.Core.Classes.EtherVeils;
 using InterknotCalculator.Core.Classes.Modifiers;
+using InterknotCalculator.Core.Classes.Server;
 using InterknotCalculator.Core.Enums;
 using InterknotCalculator.Core.Interfaces;
 
@@ -135,7 +136,8 @@ public class Sunna : SupportAgent, IAgentReference<Sunna>, IEtherVeilAgent<Delus
                 SkillTag.DirectHit, 
                 baseDmg * critMultiplier * dmgBonus * resPen 
                     * enemyDefMultiplier * stunBonus, 
-                0
+                0,
+                c.CollectActionsInfo ? new ActionInfo() : null
             ));
 
             // Reapply "Cat's Gaze" if a "Claw Sharpener" is available,

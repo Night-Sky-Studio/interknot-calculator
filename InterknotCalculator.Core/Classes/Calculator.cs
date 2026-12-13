@@ -31,7 +31,7 @@ public static class Calculator {
     /// <summary>
     /// Main damage calculation function
     /// </summary>
-    public static CalcResult Calculate(CalcRequest request) {
+    public static CalcResult Calculate(CalcRequest request, bool collectActionsInfo = false) {
         var characterId = request.AgentId;
         var weaponId = request.WeaponId;
         var mindscape = request.Mindscape;
@@ -51,7 +51,8 @@ public static class Calculator {
                 [characterId] = AgentRegistry.CreateInstance(characterId, mindscape)
             },
             MainAgentId = characterId,
-            Enemy = enemy
+            Enemy = enemy,
+            CollectActionsInfo = collectActionsInfo
         };
 
         ctx.MainAgent.SetWeapon(weaponId);

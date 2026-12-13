@@ -38,6 +38,8 @@ public static class Program {
         
         app.MapGet("/", () => Results.Text("Inter-Knot Calculator"));
         app.MapPost("/damage", async (HttpRequest request) => {
+            var collectInfo = request.Query["full"].ToString().ToLowerInvariant() == "true";
+            
             // Read request body
             var result = await request.ReadFromJsonAsync<CalcRequest>(SerializerContext.Default.CalcRequest);
             
@@ -45,7 +47,7 @@ public static class Program {
                 return Results.BadRequest("Bad request");
             }
             
-            var calcResult = Calculator.Calculate(result);
+            var calcResult = Calculator.Calculate(result, collectInfo);
             
             return Results.Json(calcResult, SerializerContext.Default.CalcResult);
         });

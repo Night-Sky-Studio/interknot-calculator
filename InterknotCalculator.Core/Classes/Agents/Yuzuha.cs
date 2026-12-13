@@ -109,7 +109,13 @@ public class Yuzuha : SupportAgent, IAgentReference<Yuzuha> {
                 or SkillTag.DefensiveAssist
                 or SkillTag.Aftershock) return;
             
-            c.ActionsQueue.Add(new(Id, "sugarburst_sparkles_x4", SkillTag.BasicAtk, 0, 0));
+            c.ActionsQueue.Add(new(
+                Id, 
+                "sugarburst_sparkles_x4", 
+                SkillTag.BasicAtk, 
+                0, 0, 
+                c.CollectActionsInfo ? new ActionInfo() : null
+            ));
             
             var buildup = GetAnomalyBuildup(c, new(SkillTag.BasicAtk, "sugarburst_sparkles"));
             c.Enemy.AddBuildupContribution(c, this, buildup, e.Agent.Element); // Flavor Match
